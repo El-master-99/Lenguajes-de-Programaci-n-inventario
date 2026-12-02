@@ -1,0 +1,47 @@
+﻿codigo;fecha;descripcion
+CLA-IMP-002;31/01/2023;Reconfiguración de controladores
+CLA-IMP-003;1/05/2020;Reconfiguración de controladores
+CLA-IMP-003;30/04/2021;Reemplazo de rodillo de arrastre
+CLA-IMP-003;2/06/2024;Limpieza de cabezal e inyectores
+CLA-LAP-001;24/12/2022;Reinstalación del sistema operativo
+CLA-LAP-003;6/08/2025;Cambio de batería
+CLA-LAP-003;26/11/2025;Reparación de puerto de carga
+CLA-LAP-004;1/04/2026;Reinstalación del sistema operativo
+CLA-LAP-007;5/06/2026;Cambio de pantalla
+CLA-LAP-008;8/02/2021;Cambio de disco por unidad de estado sólido
+CLA-LAP-008;29/10/2021;Cambio de batería
+CLA-LAP-008;13/07/2025;Cambio de pantalla
+CLA-LAP-009;27/10/2024;Cambio de pantalla
+CLA-LAP-009;4/05/2025;Cambio de pantalla
+CLA-PC-001;2/04/2019;Reemplazo de memoria RAM
+CLA-PC-001;30/06/2019;Reemplazo de fuente de poder
+CLA-PC-001;17/02/2020;Reinstalación del sistema operativo
+CLA-PC-001;27/09/2025;Cambio de disco por unidad de estado sólido
+CLA-PC-002;2/02/2019;Reemplazo de memoria RAM
+CLA-PC-002;28/05/2019;Reinstalación del sistema operativo
+CLA-PC-002;5/11/2020;Cambio de disco por unidad de estado sólido
+CLA-PC-003;23/03/2019;Limpieza interna y cambio de pasta térmica
+CLA-PC-003;16/06/2019;Reemplazo de memoria RAM
+CLA-PC-005;7/04/2026;Reemplazo de memoria RAM
+CLA-PC-006;18/11/2022;Reemplazo de memoria RAM
+CLA-PC-009;19/05/2025;Cambio de disco por unidad de estado sólido
+CLA-PC-010;15/06/2021;Reemplazo de memoria RAM
+CLA-PC-010;5/06/2022;Reemplazo de fuente de poder
+CLA-PC-013;24/11/2018;Reemplazo de memoria RAM
+CLA-PC-013;23/01/2019;Reemplazo de memoria RAM
+CLA-PC-013;14/03/2021;Reemplazo de memoria RAM
+CLA-PC-013;23/02/2024;Limpieza interna y cambio de pasta térmica
+CLA-PC-013;22/05/2025;Limpieza interna y cambio de pasta térmica
+CLA-PRY-001;26/10/2020;Reparación de puerto HDMI
+CLA-PRY-002;14/03/2021;Limpieza de filtro y ventilador
+CLA-PRY-002;6/05/2021;Limpieza de filtro y ventilador
+CLA-PRY-005;20/06/2017;Reparación de puerto HDMI
+CLA-PRY-005;31/05/2020;Reparación de puerto HDMI
+CLA-PRY-005;11/07/2020;Reparación de puerto HDMI
+CLA-PRY-005;10/01/2023;Limpieza de filtro y ventilador
+CLA-PRY-007;4/04/2023;Limpieza de filtro y ventilador
+CLA-PRY-007;16/04/2025;Reemplazo de lámpara
+CLA-TAB-002;25/12/2023;Cambio de batería
+CLA-TAB-004;14/04/2024;Cambio de batería
+CLA-TAB-004;20/09/2024;Reparación de puerto de carga
+CLA-TAB-004;23/05/2025;Cambio de pantalla

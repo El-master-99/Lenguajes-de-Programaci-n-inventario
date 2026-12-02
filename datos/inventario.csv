@@ -1,0 +1,40 @@
+﻿codigo;tipo;marca;modelo;serie;fecha_adquisicion;ubicacion;responsable;estado;reparaciones
+CLA-PC-001;Computadora;Lenovo;ThinkCentre M70s;SN447712782;12/03/2018;Laboratorio de Cómputo;Coordinador de Informática;Por dar de baja;4
+CLA-PC-002;Computadora;Lenovo;ThinkCentre M70s;SN725763863;12/03/2018;Laboratorio de Cómputo;Coordinador de Informática;Por dar de baja;3
+CLA-PC-003;Computadora;Lenovo;ThinkCentre M70s;SN549008934;12/03/2018;Laboratorio de Cómputo;Coordinador de Informática;Operativo;2
+CLA-PC-004;Computadora;HP;ProDesk 400 G7;SN555824009;20/05/2021;Laboratorio de Cómputo;Coordinador de Informática;Operativo;0
+CLA-PC-005;Computadora;HP;ProDesk 400 G7;SN163469421;20/05/2021;Laboratorio de Cómputo;Coordinador de Informática;Operativo;1
+CLA-PC-006;Computadora;HP;ProDesk 400 G7;SN232931336;20/05/2021;Laboratorio de Cómputo;Coordinador de Informática;En reparación;1
+CLA-PC-007;Computadora;HP;ProDesk 400 G9;SN166423868;15/02/2024;Laboratorio de Cómputo;Coordinador de Informática;Operativo;0
+CLA-PC-008;Computadora;HP;ProDesk 400 G9;SN719659571;15/02/2024;Laboratorio de Cómputo;Coordinador de Informática;Operativo;0
+CLA-PC-009;Computadora;Dell;OptiPlex 3080;SN728720317;8/09/2020;Biblioteca;Bibliotecario;Operativo;1
+CLA-PC-010;Computadora;Dell;OptiPlex 3080;SN337384804;8/09/2020;Biblioteca;Bibliotecario;Operativo;2
+CLA-PC-011;Computadora;Dell;OptiPlex 3090;SN550047120;11/04/2022;Secretaría;Secretaría;Operativo;0
+CLA-PC-012;Computadora;Dell;OptiPlex 3090;SN254892713;11/04/2022;Dirección;Dirección;Operativo;0
+CLA-PC-013;Computadora;Acer;Veriton X2640G;SN680557051;30/06/2017;Sala de Docentes;Coordinador de Informática;Dado de baja;5
+CLA-LAP-001;Laptop;Lenovo;IdeaPad 3 14;SN499858816;10/03/2022;Aula de Innovación;Coordinador del AIP;Operativo;1
+CLA-LAP-002;Laptop;Lenovo;IdeaPad 3 14;SN864623112;10/03/2022;Aula de Innovación;Coordinador del AIP;Operativo;0
+CLA-LAP-003;Laptop;Lenovo;IdeaPad 3 14;SN167419149;10/03/2022;Aula de Innovación;Coordinador del AIP;Operativo;2
+CLA-LAP-004;Laptop;Lenovo;IdeaPad 3 14;SN633021001;10/03/2022;Aula de Innovación;Coordinador del AIP;En reparación;1
+CLA-LAP-005;Laptop;Dell;Latitude 3420;SN559123743;22/08/2023;Sala de Docentes;Coordinador de Informática;Prestado;0
+CLA-LAP-006;Laptop;Dell;Latitude 3420;SN599936196;22/08/2023;Sala de Docentes;Coordinador de Informática;Operativo;0
+CLA-LAP-007;Laptop;Dell;Latitude 3420;SN728742260;22/08/2023;Sala de Docentes;Coordinador de Informática;Prestado;1
+CLA-LAP-008;Laptop;HP;ProBook 450 G5;SN366746013;5/11/2018;Sala de Docentes;Coordinador de Informática;Por dar de baja;3
+CLA-LAP-009;Laptop;Acer;Aspire 3 A315;SN663925448;18/07/2019;Dirección;Dirección;Operativo;2
+CLA-LAP-010;Laptop;Asus;VivoBook X515;SN753864767;14/03/2025;Dirección;Dirección;Operativo;0
+CLA-PRY-001;Proyector;Epson;PowerLite X49;SN178598835;2/04/2019;Aula 1° Secundaria A;Tutor de aula;Operativo;1
+CLA-PRY-002;Proyector;Epson;PowerLite X49;SN548955962;2/04/2019;Aula 2° Secundaria A;Tutor de aula;Operativo;2
+CLA-PRY-003;Proyector;Epson;PowerLite E20;SN552795162;27/06/2022;Aula 3° Secundaria A;Tutor de aula;Operativo;0
+CLA-PRY-004;Proyector;Epson;PowerLite E20;SN142098469;27/06/2022;Aula 4° Secundaria A;Tutor de aula;Operativo;0
+CLA-PRY-005;Proyector;BenQ;MX550;SN817491316;9/05/2016;Auditorio;Coordinador de Informática;Por dar de baja;4
+CLA-PRY-006;Proyector;BenQ;MS560;SN633300498;3/10/2023;Aula de Innovación;Coordinador del AIP;Operativo;0
+CLA-PRY-007;Proyector;Epson;PowerLite E20;SN722657734;27/06/2022;Aula 5° Secundaria A;Tutor de aula;En reparación;2
+CLA-TAB-001;Tablet;Samsung;Galaxy Tab A8;SN609059210;16/05/2023;Aula de Innovación;Coordinador del AIP;Operativo;0
+CLA-TAB-002;Tablet;Samsung;Galaxy Tab A8;SN848443217;16/05/2023;Aula de Innovación;Coordinador del AIP;Operativo;1
+CLA-TAB-003;Tablet;Samsung;Galaxy Tab A8;SN885076355;16/05/2023;Aula de Innovación;Coordinador del AIP;Prestado;0
+CLA-TAB-004;Tablet;Lenovo;Tab M10;SN794849312;24/02/2020;Aula de Innovación;Coordinador del AIP;Operativo;3
+CLA-IMP-001;Impresora;Epson;L3250;SN595741540;30/01/2023;Secretaría;Secretaría;Operativo;0
+CLA-IMP-002;Impresora;HP;LaserJet Pro M404dn;SN481676682;14/12/2020;Dirección;Dirección;Operativo;1
+CLA-IMP-003;Impresora;Canon;PIXMA G3110;SN225730654;21/08/2018;Sala de Docentes;Coordinador de Informática;Dado de baja;3
+CLA-ROU-001;Router;TP-Link;Archer C6;SN365874400;6/10/2021;Laboratorio de Cómputo;Coordinador de Informática;Operativo;0
+CLA-ROU-002;Router;TP-Link;Archer C6;SN527239380;6/10/2021;Biblioteca;Coordinador de Informática;Operativo;0
